@@ -16,7 +16,7 @@ Version v24 of the PEPA Eclipse Plug-in is available from http://www.dcs.ed.ac.u
 
 This is an earlier version of the PEPA software which can be used if you are unable to run the latest version due to Java or Eclipse version conflicts.
 
-# Installation
+# Installing PEPA (v25)
 
 1 - Open your copy of Eclipse, and select Help >> Install New Software...
 
