@@ -24,27 +24,51 @@ Next, download Eclipse from http://www.eclipse.org. You will need Eclipse Kepler
 
 ![Help >> Install New Software...](https://raw.githubusercontent.com/PEPA-UEDIN/PEPA-Eclipse-Plug-in/master/uk.ac.ed.inf.resources/3.png)
 
+4 - Select the features you wish to install, in this screen shot we have selected all
+
 ![Help >> Install New Software...](https://raw.githubusercontent.com/PEPA-UEDIN/PEPA-Eclipse-Plug-in/master/uk.ac.ed.inf.resources/4.png)
+
+5 - Click Next, review the features and press Finish
 
 ![Help >> Install New Software...](https://raw.githubusercontent.com/PEPA-UEDIN/PEPA-Eclipse-Plug-in/master/uk.ac.ed.inf.resources/5.png)
 
+6 - Eclipse will download and install the features
+
 ![Help >> Install New Software...](https://raw.githubusercontent.com/PEPA-UEDIN/PEPA-Eclipse-Plug-in/master/uk.ac.ed.inf.resources/6.png)
+
+7 - This warning is normal, you can continue
 
 ![Help >> Install New Software...](https://raw.githubusercontent.com/PEPA-UEDIN/PEPA-Eclipse-Plug-in/master/uk.ac.ed.inf.resources/7.png)
 
+8 - Press "Yes" to restart your Eclipse
+
 ![Help >> Install New Software...](https://raw.githubusercontent.com/PEPA-UEDIN/PEPA-Eclipse-Plug-in/master/uk.ac.ed.inf.resources/8.png)
+
+9 - To start modelling, go to File >> New >> Project
 
 ![Help >> Install New Software...](https://raw.githubusercontent.com/PEPA-UEDIN/PEPA-Eclipse-Plug-in/master/uk.ac.ed.inf.resources/9.png)
 
+10 - Select "General Project"
+
 ![Help >> Install New Software...](https://raw.githubusercontent.com/PEPA-UEDIN/PEPA-Eclipse-Plug-in/master/uk.ac.ed.inf.resources/10.png)
+
+11 - Enter a name for the Project and press Finish
 
 ![Help >> Install New Software...](https://raw.githubusercontent.com/PEPA-UEDIN/PEPA-Eclipse-Plug-in/master/uk.ac.ed.inf.resources/11.png)
 
+12 - Go to File >> New >> File
+
 ![Help >> Install New Software...](https://raw.githubusercontent.com/PEPA-UEDIN/PEPA-Eclipse-Plug-in/master/uk.ac.ed.inf.resources/12.png)
+
+13 - Give the file a name, it **must** have the .pepa file extension
 
 ![Help >> Install New Software...](https://raw.githubusercontent.com/PEPA-UEDIN/PEPA-Eclipse-Plug-in/master/uk.ac.ed.inf.resources/13.png)
 
+14 - Click "Yes" to switch perspective
+
 ![Help >> Install New Software...](https://raw.githubusercontent.com/PEPA-UEDIN/PEPA-Eclipse-Plug-in/master/uk.ac.ed.inf.resources/14.png)
+
+15 - Eclipse should now look similar to the below screen-shot. Notice the PEPA menu option
 
 ![Help >> Install New Software...](https://raw.githubusercontent.com/PEPA-UEDIN/PEPA-Eclipse-Plug-in/master/uk.ac.ed.inf.resources/15.png)
 
