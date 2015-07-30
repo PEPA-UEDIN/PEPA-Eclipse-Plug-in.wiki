@@ -22,6 +22,8 @@ Next, download Eclipse from http://www.eclipse.org. You will need Eclipse Kepler
 
 3 - Enter a name, for example `PEPA`, and set the location to `http://www.dcs.ed.ac.uk/pepa/group/updatesite`
 
+![Help >> Install New Software...](https://raw.githubusercontent.com/PEPA-UEDIN/PEPA-Eclipse-Plug-in/master/uk.ac.ed.inf.resources/3.png)
+
 ![Help >> Install New Software...](https://raw.githubusercontent.com/PEPA-UEDIN/PEPA-Eclipse-Plug-in/master/uk.ac.ed.inf.resources/4.png)
 
 ![Help >> Install New Software...](https://raw.githubusercontent.com/PEPA-UEDIN/PEPA-Eclipse-Plug-in/master/uk.ac.ed.inf.resources/5.png)
