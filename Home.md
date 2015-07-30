@@ -2,5 +2,5 @@
 
 Welcome to the PEPA wiki!
 
-* [Installation Guide]() 
+* [Installation Guide](https://github.com/PEPA-UEDIN/PEPA-Eclipse-Plug-in/wiki/Installation-guide) 
 
