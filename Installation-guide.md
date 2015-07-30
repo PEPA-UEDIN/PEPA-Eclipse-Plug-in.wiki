@@ -1,4 +1,8 @@
+1 - Open your copy of Eclipse, and select Help >> Install New Software...
+
 ![Help >> Install New Software...](https://raw.githubusercontent.com/PEPA-UEDIN/PEPA-Eclipse-Plug-in/master/uk.ac.ed.inf.resources/1.png)
+
+2 - Click Add to open add site dialogue
 
 ![Help >> Install New Software...](https://raw.githubusercontent.com/PEPA-UEDIN/PEPA-Eclipse-Plug-in/master/uk.ac.ed.inf.resources/2.png)
 
