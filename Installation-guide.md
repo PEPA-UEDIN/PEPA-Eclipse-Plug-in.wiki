@@ -10,7 +10,7 @@ The Java Standard Edition (SE) Development Kit is also known as the JDK. We test
 
 Next, download Eclipse from http://www.eclipse.org. You will need Eclipse Kepler or later. Version v25 of the PEPA Eclipse Plug-in is not compatible with earlier versions of Eclipse.
 
-# Installing PEPA (v25)
+# Installing PEPA (v25+)
 
 1 - Open your copy of Eclipse, and select Help >> Install New Software...
 
